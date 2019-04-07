@@ -1,0 +1,37 @@
+* =Software=
+
+*Definition:*
+A set of instructions given to the computer to solve a specific problem is called Software. Software is also called a program. Software is consists of  instructions, organized for common purpose that tells the computer to perform specific tasks.
+
+*Program:*
+ A set of  instructions given to the computer to solve a specific task. A Software is a set of different programs. Programs also can be a tools that are perform specific tasks like in Microsoft Word, There are all tools can said to be programs.
+
+Type's of Software:
+1.  *System Software:*
+System Software is set or consist  of programs to control
+and to maintain the operations of a computer hardware’s. System Software manage the Hardware and Software resources and provide the common services of Hardware. It controls the usage of  hardware components and its allocations. It also enables applications programs to execute properly in  system. It controls the basic operations like saving data on disk, making computer to work and printing a documents etc.
+Example: Operating System, Utility Software and Device Drivers etc.
+2. *Application Software:*
+Application Software consists of different programs that are designed to perform various tasks.
+Type’s of Application Software
+There are two types of Application Software:
+ 
+•	*Customized Software*
+Customized Software is design for a particular person or an organization. These software are design according to the user need to use. These software’s can be expensive because these are specially design software’s.
+Example:
+		A Software develop for a particular university or an organization.
+ 
+•	*Package Software:*
+Package Software is design for public use. This software is developed for sale in less cost for public use. Package Software’s can easily purchasable from the market for public. By using these applications the user can perform their daily activities. It is developed for all person or user to perform some special task.
+Example:
+Microsoft Office is an big example of Package Software, Corel Draw and Photoshop etc.
+3. *Utility Software:*
+Utility Software is special purpose use software’s. These Software’s is design for a particular task. 
+Example:
+Video / Audio Players, File Explorers, Downloader Managers etc.	
+4. *Device Driver:*
+Device Driver is used to active an hardware component that we attached with system. It alive the device or hardware component for use in system. These Software’s work when we attached any portable device with system to run. It help or enable user devise to connect with system for use.
+Example:
+			USB derivers, Hard Disk derivers, Keyboard derivers and Mouse derivers etc.
+
+
